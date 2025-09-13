@@ -1,0 +1,10 @@
+{
+    "name": "websocket-memory-test",
+    "dependencies": {
+        "vibe-d": "*",
+        "zmqd": "*"
+    },
+    "buildRequirements": ["silenceDeprecations"],
+    "lflags": ["-L-L/usr/lib/x86_64-linux-gnu/", "-ltcmalloc"],
+    "description": "Minimal WebSocket memory test"
+}
